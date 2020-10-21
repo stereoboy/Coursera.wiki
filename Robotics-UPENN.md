@@ -6,3 +6,10 @@
 ### [2. Computational Motion Planning](https://www.coursera.org/learn/robotics-motion-planning)
 
 ### [5. Estimation and Learning](https://www.coursera.org/learn/robotics-learning)
+#### Gaussian Model Learning
+
+#### Bayesian Estimation - Target Tracking
+
+#### Mapping
+
+#### Bayesian Estimation - Localization
